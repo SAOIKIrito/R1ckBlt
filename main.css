@@ -1,0 +1,190 @@
+﻿
+body{
+    background: black;
+    padding-top: 125px;
+    color:white;
+    margin-left: 20px;
+}
+.banner {
+    background: linear-gradient(#520262, #1a0676, #2a126a);
+    height: 15vh;
+    border-radius: 25px;
+    text-align: center;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    animation: flicker 10s infinite alternate;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    opacity: 0.9;
+}
+    
+}
+@keyframes flicker{
+    0% {box-shadow: 0 0  20px #520262, 0 0 40px #1a0676;}
+    50% {box-shadow: 0 0  40px #8a2be2, 0 0 80px #4a00e0;}
+    100% {box-shadow: 0 0  10px #2a126a, 0 0 20px #520262;}
+}
+.q{
+    color:#b51c1c;
+    text-decoration:none;
+    margin-top: 40px;
+    font-size: 30px;
+    margin: 25px 70px;
+    padding: 8px 16px;
+    
+  
+    
+}
+.q:hover{
+    color:#08b4f7;
+}
+.w{
+    color:white;
+    margin-left:40px;
+    font-family:"Trebuchet MS";
+    font-size:40px;
+}
+.inf{
+    display:flex;
+    align-items:flex-start;
+    gap:6%;
+  
+    
+}
+.inf2 {
+    color: white;
+    background: linear-gradient(#4a00e0, #4a00e0,#520262, black, #1a0676);
+    height: 600px;
+    width: 600px;
+    border-radius: 25px;
+    text-align: center;
+    font-size: 40px;
+    padding: 20px;
+    font-family:'Trebuchet MS';
+}
+img{
+    width: 800px;
+    height:auto;
+}
+.knop{
+    width: 200px;
+    height:40px;
+    padding-left: 40%;
+}
+.knop2{
+    background: red;
+    border-radius: 50px;
+    height: 60px;
+}
+.knop3 {
+    text-decoration: none;
+    color: white;
+    font-weight:900;
+}
+.knop2:hover{
+    color: red;
+    background: #08b4f7;
+}
+.gmail{
+    text-decoration: none;
+}
+@keyframes flash{
+    100% {
+        box-shadow: 0 0 40px #08b4f7, 0 0 80px #08b4f7;
+    }
+}
+.gmail1:hover{
+    animation: flash  1s both;
+}
+.gmail1 {
+    background-color: red;
+    color: white;
+    height: 40px;
+    border-width: 5px;
+    border-image: linear-gradient(#520262, #1a0676, #2a126a);
+    border-image-slice: 1;
+    
+}
+a{
+    text-decoration:none;
+    color: blue;
+}
+a:hover {
+        color: white;
+    }
+#text{
+    display: flex;
+    gap: 60px;
+}
+.photo1{
+    height:auto;
+    width:250px;
+}
+.text1{
+    font-size:26px;
+    border:5px solid transparent;
+    border-image: linear-gradient(45deg, red, blue) 1;
+    padding:20px;
+   
+}
+.footer{
+    text-align: center;
+}
+@media (max-width: 768px) {
+    .inf {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+
+    .inf2 {
+        width: 100%;
+        height: auto;
+        font-size: 24px;
+        padding: 15px;
+    }
+
+    .text1 {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    .w {
+        font-size: 24px;
+        margin-left: 10px;
+    }
+
+    .q {
+        font-size: 12px;
+        margin: 10px 10px;
+    }
+
+    body {
+        margin-left: 0;
+        padding: 10px;
+        padding-top: 100px;
+    }
+
+    .banner {
+        width: 100%;
+        margin-left: 0;
+        height: 9vh;
+    }
+
+    .knop {
+        padding-left: 90px;;
+        
+    }
+
+    .photo1 {
+        width: 150px;
+    }
+}
